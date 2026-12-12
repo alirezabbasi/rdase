@@ -4,6 +4,8 @@
 
 RDASE is an approach, not an application, framework, or orchestration tool. No agent platform, model provider, package manager, or technology stack is required. This repository publishes the method and provides optional prompts, templates, and an example you can adapt.
 
+![RDASE operating model: humans set direction; Plan, Execute, Review, and Progress share a repository that retains code, decisions, tests, and evidence as the product evolves.](assets/rdase-operating-model.webp)
+
 Open the repository with an AI model and build from there. As models improve, they can take on more of the work that once needed specialized tools. RDASE keeps the method independent of those tools: the model can change, while the repository retains the product decisions, code, tests, and evidence.
 
 ## Build first
