@@ -1,0 +1,2 @@
+# Optional — Release readiness
+Assess the accepted baseline against approved release scope and environment. Verify security/privacy/licensing, deployment and rollback, backup restore, monitoring, load and reliability, support, user acceptance and outstanding blockers as applicable. Produce evidence and a go/no-go recommendation. Do not deploy or approve release on behalf of human authority. Record exact approved environment and candidate only after explicit human authorization.
