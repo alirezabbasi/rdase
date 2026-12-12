@@ -4,6 +4,14 @@
 
 RDASE is an approach, not an application, framework, or orchestration tool. No agent platform, model provider, package manager, or technology stack is required. This repository publishes the method and provides optional prompts, templates, and an example you can adapt.
 
+## Build first
+
+**Build the smallest thing a user can actually use. Learn from it. Build the next thing.**
+
+Do enough discovery to choose a real user problem, then start building. Keep the engineering and process as simple as the product allows. Add complexity only when a real product need, risk, or constraint calls for it. Put new ideas in the backlog instead of expanding the work already under way.
+
+Models and tools will change. The method stays the same: deliver something useful, check that it works, and let what you learn guide the next step.
+
 ## The loop
 
 | Step | Output |
