@@ -25,6 +25,10 @@ Models and tools will change. The method stays the same: deliver something usefu
 | Review | An independent decision tied to the exact candidate and criteria |
 | Progress | An updated baseline and the next highest-value capability |
 
+> Execution reports are claims. Verification evidence supports those claims. Independent review determines acceptance.
+
+Success is not the absence of rejections. It is the ability to reach acceptance without lowering the quality bar or relying on repeated human intervention.
+
 A rejection returns to execution with consolidated findings. A missing human decision pauses only the work it affects. Engineering acceptance does not authorize deployment or release.
 
 ## Start with one capability
