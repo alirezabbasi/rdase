@@ -1,5 +1,5 @@
 # Capability ID — title
-User outcome / baseline SHA / criteria revision:
+User outcome / starting SHA (accepted baseline, or unaccepted setup for the first package) / criteria revision:
 Scope and non-goals:
 Existing functionality to reuse:
 Dependencies and authority decisions:

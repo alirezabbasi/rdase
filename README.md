@@ -18,6 +18,16 @@ Do enough discovery to choose a real user problem, then start building. Keep the
 
 Models and tools will change. The method stays the same: deliver something useful, check that it works, and let what you learn guide the next step.
 
+## From idea to first execution
+
+**Idea → Discovery → Product definition → Technology selection → Engineering bootstrap → Walking skeleton → Independent acceptance.**
+
+Start with a few lines in [IDEA.md](product/IDEA.md). Use [Bootstrap](prompts/00-bootstrap.md) to check the problem, define the first useful journey, and agree on the simplest technology. [Establish](prompts/01-establish.md) prepares just enough engineering setup to build and verify it.
+
+The first [PLAN](prompts/02-plan.md) turns that journey into one work package with observable acceptance criteria. The first [EXECUTE](prompts/03-execute.md) builds the walking skeleton: one real end-to-end user journey. The same REVIEW and PROGRESS used for later changes establish the first accepted baseline.
+
+See the [quickstart](START.md#from-idea-to-first-plan-and-execution) for what to record at each handoff and the [worked example](examples/EXAMPLE.md) for what a first package looks like.
+
 ## The loop
 
 | Step | Output |
@@ -45,12 +55,6 @@ A rejection returns to execution with consolidated findings. A missing human dec
 | Evidence | Assertion, Observation, Evidence, Artifact |
 
 This is RDASE's lightweight adaptation of the MAZGA concept, not a required schema or an official MAZGA registry. Combine the building blocks you need: a requirement, for example, can express an **Intent** under a **Constraint** in a specific **Context**. See the [Knowledge Atom guide](engineering/KNOWLEDGE.md).
-
-## Start with one capability
-
-1. Read the [quickstart](START.md) and record the idea in [product/IDEA.md](product/IDEA.md).
-2. Use [the bootstrap prompt](prompts/00-bootstrap.md) to validate the problem and identify decisions. Do not start implementation on unapproved assumptions.
-3. Establish a small working end-to-end journey, then use the delivery loop. The [worked example](examples/EXAMPLE.md) traces one slice from intent to acceptance.
 
 Use the [operating guide](GUIDE.md) for role separation, verification, risk, and release. [AGENTS.md](AGENTS.md) is a starter agent contract to adapt to your own project. See the [changelog](CHANGELOG.md) for version history and [contributing guide](CONTRIBUTING.md) to propose improvements.
 

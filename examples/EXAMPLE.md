@@ -2,13 +2,17 @@
 
 This fictional scenario illustrates the method. It does not prescribe a stack, and the checks below are proposed, not executed results.
 
-## Discover and establish
+## From raw idea to the first package
 
-Clinic staff want fewer missed appointments. First validate that missed appointments are frequent enough to matter, and that reminders would help. Agree a threshold and a stop rule before a small, consented trial.
+**Raw idea:** “Could reminders reduce missed appointments?” Clinic staff are the initial users. Their current alternative is calling patients manually. Check appointment and missed-visit counts without collecting new personal data, and ask staff how often they make reminder calls. Agree a threshold and a stop rule before deciding to build. This example assumes that the problem was validated and that the product owner approved the following slice.
 
-The first working journey is simple: staff schedule an appointment, a sandbox recipient receives one reminder, and the interface shows the delivery outcome. No real patient records or live messaging are required for verification.
+**Definition and setup:** Staff can schedule a fictional appointment and see the result of sending one reminder. No live patient data, bulk campaigns, or dashboards. Compare adapting an existing scheduler with a small standalone implementation. Assume approval to reuse the existing scheduler and use a sandbox sender. Establish a local start command and a test entry point without implementing the reminder journey yet.
 
-## Plan
+**First PLAN — `REM-001`:** A staff member schedules a fictional appointment through the existing interface. With a fixed clock, the reminder becomes due and reaches the sandbox recipient once. The staff interface shows the sandbox delivery outcome after reload. The same journey run before the reminder is due sends nothing; rerunning the due job does not send a duplicate. Persist these checks and their expected results in the package against the setup revision before writing product code.
+
+**First EXECUTE:** Implement the slice and record the observed journey and negative checks against one Git candidate. Sandbox evidence cannot establish live delivery. Have an eligible non-author verify the candidate in REVIEW. Only an independent ACCEPT lets PROGRESS record the first accepted baseline and pick opt-out as the next capability.
+
+## Plan the next capability
 
 **Outcome:** A recipient who opts out stops receiving future reminders.
 **Scope:** Record opt-out, suppress future sends, and record a minimal audit event.
