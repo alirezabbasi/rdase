@@ -8,6 +8,8 @@ RDASE is an approach, not an application, framework, or orchestration tool. No a
 
 Open the repository with an AI model and build from there. As models improve, they can take on more of the work that once needed specialized tools. RDASE keeps the method independent of those tools: the model can change, while the repository retains the product decisions, code, tests, and evidence.
 
+Preserve reusable product knowledge as [Knowledge Atoms](engineering/KNOWLEDGE.md): small, versioned statements that make intent, evidence, and authority explicit and survive a change of model or implementation.
+
 ## Build first
 
 **Build the smallest thing a user can actually use. Learn from it. Build the next thing.**

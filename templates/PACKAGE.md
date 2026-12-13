@@ -9,3 +9,4 @@ Implementation boundaries and migration impact:
 |---|---|---|
 Fast and complete gate commands:
 Acceptance evidence required:
+Relevant Knowledge Atom revisions and open questions (if any):

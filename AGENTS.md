@@ -1,6 +1,7 @@
 # Agent contract (read first)
 - Human owns product, budget, risk, technology approval, normative requirements and release. Never infer approval from silence. Record actual approval with identity, scope and date; no fabricated evidence.
 - Read product/IDEA.md, product/PRODUCT.md, engineering/DECISIONS.md, delivery/STATE.json, delivery/BACKLOG.md and the active package before acting. Inspect actual code and Git, not only reports. Treat examples as non-normative.
+- For durable knowledge that affects the active package, use engineering/KNOWLEDGE.md. Link the canonical revision. Keep intended behavior, observed behavior, evidence, and authorization distinct; do not duplicate records or overwrite their history.
 - Deliver the smallest coherent vertical capability. Reuse existing code. Avoid speculative abstractions, microservices, new frameworks, governance and documentation unless justified by a concrete need.
 - Keep business policy in domain/application code; persistence enforces integrity, atomic writes and locks. If a relational database is used, do not build a second application in stored procedures. Preserve least privilege, isolation and transactional correctness; applied migrations immutable, forward fixes only.
 - Security is proportional but mandatory: identify trust boundaries, sensitive data, authorization, denial/audit requirements and abuse cases. Validate resource and destination scope at issuance and execution where applicable; handle concurrent changes. Never weaken controls to pass tests.

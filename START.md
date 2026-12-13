@@ -26,4 +26,6 @@ One model can plan and implement. Using the same model family for review is poss
 
 Treat the execution report as a handoff, not an acceptance record. When review finds a gap, stay with the same package and address related findings together. Bring in a human for a real authority decision, not to relay routine findings.
 
+If the first capability turns on a term, rule, or assumption someone could misunderstand, record it as a [Knowledge Atom](engineering/KNOWLEDGE.md) in the existing product or engineering docs and link it from the package. Start with one, not a catalog.
+
 Measure accepted user outcomes, lead time, rework, and human effort rather than commit count or document volume. Use adoption, customer feedback, or commercial outcomes when you have real data. See the [guide](GUIDE.md) and [example](examples/EXAMPLE.md).

@@ -21,4 +21,15 @@ The first working journey is simple: staff schedule an appointment, a sandbox re
 - **Review:** The independent reviewer records REJECT for A: the provider-handoff-first ordering is unproven. EXECUTE addresses the finding in the same package and records fresh evidence for candidate B. The reviewer checks both orderings, the visible status, and the audit event against B before accepting it.
 - **Progress:** Only a recorded ACCEPT for B can move the baseline and open the next outcome. No new package, relaxed criterion, or routine human intervention is needed to resolve the rejection.
 
+## What the repository should remember
+
+This example uses fictional revisions and evidence labels. In a real repository, pin each referenced revision and link to the actual observations.
+
+| Atom | Statement | Source and authority |
+| --- | --- | --- |
+| `KA-REM-HANDOFF@1` (Concept) | Provider handoff means the provider has accepted the reminder for sending. It does not mean delivery to the recipient. | Defined in the product contract; not a delivery observation. |
+| `KA-REM-OPTOUT@1` (Invariant) | If opt-out commits before provider handoff, suppress the reminder. If handoff wins, opt-out applies to future sends only. | Approved for this hypothetical slice; links to the concept above. Approval sets the rule but does not prove the implementation. |
+
+PLAN links both revisions rather than copying the rule. For candidate A, the observation covers only one ordering, so the rule is not shown to hold in both. The reviewer rejects A on that gap. Candidate B's evidence covers both, and the independent review checks them. PROGRESS keeps the same atom identities and records the scoped evidence for B without rewriting the approved rule or erasing what was missing for A.
+
 Live patient data and sending require separate privacy and release decisions.

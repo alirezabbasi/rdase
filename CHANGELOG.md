@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Add lightweight Knowledge Atoms and domain concepts to the existing delivery loop. Keep identity, provenance, evidence, authority, and revision history in repository records rather than a separate system.
 - Distinguish execution claims, candidate-bound evidence, and independent acceptance across the delivery loop, including the path from rejection to correction and re-review.
 
 ## v0.1.0

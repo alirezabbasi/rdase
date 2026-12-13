@@ -15,6 +15,9 @@ Initialize Git if absent; commit the approved bootstrap and preserve unrelated f
 Milestones: validated problem -> walking skeleton -> core product -> internal alpha -> pilot readiness -> bounded customer pilot -> commercial release -> expansion. Each milestone has observable exit conditions. Do not add future platform capabilities to MVP. Backlog entries are vertical user outcomes, not layers. Map dependencies; distinguish true implementation dependencies from release gates. Resolve cycles by joint evidence or explicit authority, not by falsifying status. Prioritize value, risk reduction and dependencies. Keep one active package unless independent worktrees and integration plan justify parallelism.
 
 ## 5. Delivery loop
+
+Use [Knowledge Atoms](engineering/KNOWLEDGE.md) for concepts, invariants, decisions, or observations the next capability will need. Link the relevant revisions from the work package, keep claims and evidence separate, and carry durable learning forward after acceptance. Use existing repository records rather than a parallel knowledge store.
+
 PLAN: inspect accepted baseline and existing work, select one coherent capability, define scope/non-goals, behavior, security, migration impact and executable acceptance. Persist package and exact criteria before implementation. EXECUTE: implement end-to-end, run focused tests while iterating, then complete gate, commit coherent changes and pin SHA. REVIEW: independent non-author checks actual code and reproducible evidence, tests adversarial cases, records ACCEPT/REJECT. PROGRESS: record acceptance, integrate without unreviewed changes, update baseline/backlog, choose next capability; PLAN prepares next package. Rejection returns to EXECUTE, not to new architecture planning. Authority blocker records exact decision and resume stage. If scope changes, update package with approval and re-review affected criteria.
 
 ## 6. Verification
