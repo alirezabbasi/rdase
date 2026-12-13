@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="540" viewBox="0 0 1240 540" role="img" aria-labelledby="title desc">
+<title id="title">Knowledge outlives the code</title>
+<desc id="desc">RDASE's MAZGA-inspired adaptation groups 16 knowledge building blocks into Meaning, Direction, Change, and Evidence: Concept, Entity, Context, Relation, Intent, Constraint, Decision, Authority, Actor, Behavior, State, Transition, Assertion, Observation, Evidence, Artifact.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#111e2a"/><stop offset="1" stop-color="#090e18"/></linearGradient></defs>
+<rect width="1240" height="540" rx="26" fill="url(#bg)"/>
+<rect x="1" y="1" width="1238" height="538" rx="25" fill="none" stroke="#304050" stroke-width="2"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="50" y="62" fill="#7cf0d1" font-size="21" font-weight="700" letter-spacing="2">RDASE / MAZGA-INSPIRED KNOWLEDGE MODEL</text>
+<text x="47" y="135" fill="#f3f8fc" font-size="57" font-weight="700" letter-spacing="-2">Knowledge outlives the code.</text>
+<text x="50" y="181" fill="#b9c9d8" font-size="26">16 building blocks for what the repository needs to remember.</text>
+<path d="M50 210H1190" stroke="#344555"/>
+<g transform="translate(50,238)">
+<rect width="270" height="237" rx="15" fill="#121d28" stroke="#334655"/>
+<rect x="20" y="22" width="30" height="23" rx="4" fill="#7cf0d1"/>
+<text x="35" y="39" text-anchor="middle" fill="#0c1520" font-size="14" font-weight="700">01</text>
+<text x="63" y="40" fill="#7cf0d1" font-size="21" font-weight="700" letter-spacing="1">MEANING</text>
+<path d="M20 63H250" stroke="#344555"/>
+<circle cx="24" cy="88" r="3" fill="#7cf0d1"/><text x="41" y="97" fill="#f3f8fc" font-weight="700" font-size="26">Concept</text>
+<circle cx="24" cy="125" r="3" fill="#7cf0d1"/><text x="41" y="134" fill="#f3f8fc" font-weight="700" font-size="26">Entity</text>
+<circle cx="24" cy="162" r="3" fill="#7cf0d1"/><text x="41" y="171" fill="#f3f8fc" font-weight="700" font-size="26">Context</text>
+<circle cx="24" cy="199" r="3" fill="#7cf0d1"/><text x="41" y="208" fill="#f3f8fc" font-weight="700" font-size="26">Relation</text>
+</g>
+<g transform="translate(340,238)">
+<rect width="270" height="237" rx="15" fill="#121d28" stroke="#334655"/>
+<rect x="20" y="22" width="30" height="23" rx="4" fill="#b5c6ff"/>
+<text x="35" y="39" text-anchor="middle" fill="#0c1520" font-size="14" font-weight="700">02</text>
+<text x="63" y="40" fill="#b5c6ff" font-size="21" font-weight="700" letter-spacing="1">DIRECTION</text>
+<path d="M20 63H250" stroke="#344555"/>
+<circle cx="24" cy="88" r="3" fill="#b5c6ff"/><text x="41" y="97" fill="#f3f8fc" font-weight="700" font-size="26">Intent</text>
+<circle cx="24" cy="125" r="3" fill="#b5c6ff"/><text x="41" y="134" fill="#f3f8fc" font-weight="700" font-size="26">Constraint</text>
+<circle cx="24" cy="162" r="3" fill="#b5c6ff"/><text x="41" y="171" fill="#f3f8fc" font-weight="700" font-size="26">Decision</text>
+<circle cx="24" cy="199" r="3" fill="#b5c6ff"/><text x="41" y="208" fill="#f3f8fc" font-weight="700" font-size="26">Authority</text>
+</g>
+<g transform="translate(630,238)">
+<rect width="270" height="237" rx="15" fill="#121d28" stroke="#334655"/>
+<rect x="20" y="22" width="30" height="23" rx="4" fill="#f7ca89"/>
+<text x="35" y="39" text-anchor="middle" fill="#0c1520" font-size="14" font-weight="700">03</text>
+<text x="63" y="40" fill="#f7ca89" font-size="21" font-weight="700" letter-spacing="1">CHANGE</text>
+<path d="M20 63H250" stroke="#344555"/>
+<circle cx="24" cy="88" r="3" fill="#f7ca89"/><text x="41" y="97" fill="#f3f8fc" font-weight="700" font-size="26">Actor</text>
+<circle cx="24" cy="125" r="3" fill="#f7ca89"/><text x="41" y="134" fill="#f3f8fc" font-weight="700" font-size="26">Behavior</text>
+<circle cx="24" cy="162" r="3" fill="#f7ca89"/><text x="41" y="171" fill="#f3f8fc" font-weight="700" font-size="26">State</text>
+<circle cx="24" cy="199" r="3" fill="#f7ca89"/><text x="41" y="208" fill="#f3f8fc" font-weight="700" font-size="26">Transition</text>
+</g>
+<g transform="translate(920,238)">
+<rect width="270" height="237" rx="15" fill="#121d28" stroke="#334655"/>
+<rect x="20" y="22" width="30" height="23" rx="4" fill="#d7baff"/>
+<text x="35" y="39" text-anchor="middle" fill="#0c1520" font-size="14" font-weight="700">04</text>
+<text x="63" y="40" fill="#d7baff" font-size="21" font-weight="700" letter-spacing="1">EVIDENCE</text>
+<path d="M20 63H250" stroke="#344555"/>
+<circle cx="24" cy="88" r="3" fill="#d7baff"/><text x="41" y="97" fill="#f3f8fc" font-weight="700" font-size="26">Assertion</text>
+<circle cx="24" cy="125" r="3" fill="#d7baff"/><text x="41" y="134" fill="#f3f8fc" font-weight="700" font-size="26">Observation</text>
+<circle cx="24" cy="162" r="3" fill="#d7baff"/><text x="41" y="171" fill="#f3f8fc" font-weight="700" font-size="26">Evidence</text>
+<circle cx="24" cy="199" r="3" fill="#d7baff"/><text x="41" y="208" fill="#f3f8fc" font-weight="700" font-size="26">Artifact</text>
+</g>
+<text x="50" y="508" fill="#a9bacc" font-size="19">Use only what matters to the work. No new tools or process required.</text>
+</g>
+<g fill="none" stroke="#7cf0d1" stroke-width="2" opacity=".8" transform="translate(1135 104)">
+<ellipse rx="47" ry="17"/><ellipse rx="47" ry="17" transform="rotate(60)"/><ellipse rx="47" ry="17" transform="rotate(-60)"/><circle r="5" fill="#7cf0d1"/>
+</g></svg>

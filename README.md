@@ -33,6 +33,19 @@ Success is not the absence of rejections. It is the ability to reach acceptance 
 
 A rejection returns to execution with consolidated findings. A missing human decision pauses only the work it affects. Engineering acceptance does not authorize deployment or release.
 
+## 16 knowledge building blocks
+
+![RDASE's MAZGA-inspired knowledge model, grouped into Meaning, Direction, Change, and Evidence.](assets/knowledge-building-blocks.svg)
+
+| View | Building blocks |
+| --- | --- |
+| Meaning | Concept, Entity, Context, Relation |
+| Direction | Intent, Constraint, Decision, Authority |
+| Change | Actor, Behavior, State, Transition |
+| Evidence | Assertion, Observation, Evidence, Artifact |
+
+This is RDASE's lightweight adaptation of the MAZGA concept, not a required schema or an official MAZGA registry. Combine the building blocks you need: a requirement, for example, can express an **Intent** under a **Constraint** in a specific **Context**. See the [Knowledge Atom guide](engineering/KNOWLEDGE.md).
+
 ## Start with one capability
 
 1. Read the [quickstart](START.md) and record the idea in [product/IDEA.md](product/IDEA.md).
