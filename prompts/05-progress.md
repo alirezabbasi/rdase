@@ -1,5 +1,5 @@
 # 05 — PROGRESS
-Read AGENTS.md and the latest authoritative review for the exact active candidate. Verify reviewer authority, independence, candidate SHA, and acceptance evidence.
+Read AGENTS.md and the latest authoritative review for the exact active candidate. Verify reviewer authority, independence, candidate SHA, and criteria revision. Use the independent review record as the basis for progress; an execution report, passing check, or READY FOR REVIEW status does not authorize it.
 
 - **ACCEPT:** Continue with PROGRESS below.
 - **REJECT:** Do not advance the backlog. Return control to EXECUTE with the existing package and review findings. Do not mark the capability DONE, change the accepted baseline, or pick the next capability.

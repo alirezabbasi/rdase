@@ -16,12 +16,14 @@ Use RDASE in a new product or adopt it for one bounded capability in an existing
 | --- | --- |
 | Next capability selected | [02 — Plan](prompts/02-plan.md) |
 | Work package ready | [03 — Execute](prompts/03-execute.md) |
-| Candidate ready | [04 — Review](prompts/04-review.md) |
-| Accepted | [05 — Progress](prompts/05-progress.md) |
-| Rejected | [03 — Execute](prompts/03-execute.md), addressing related findings together |
+| Candidate pinned with verification evidence | [04 — Review](prompts/04-review.md) |
+| Independent ACCEPT for the exact candidate | [05 — Progress](prompts/05-progress.md) |
+| Independent REJECT | [03 — Execute](prompts/03-execute.md), addressing related findings together |
 | Human decision required | Record the decision, then resume the blocked stage |
 | Accepted baseline being considered for release | [06 — Release readiness](prompts/06-release-readiness.md) |
 
 One model can plan and implement. Using the same model family for review is possible only if the reviewer is genuinely independent of implementation and acceptance-evidence authorship; a fresh chat alone is not proof. If independence or authority cannot be shown, obtain an eligible human review or keep the package pending.
+
+Treat the execution report as a handoff, not an acceptance record. When review finds a gap, stay with the same package and address related findings together. Bring in a human for a real authority decision, not to relay routine findings.
 
 Measure accepted user outcomes, lead time, rework, and human effort rather than commit count or document volume. Use adoption, customer feedback, or commercial outcomes when you have real data. See the [guide](GUIDE.md) and [example](examples/EXAMPLE.md).

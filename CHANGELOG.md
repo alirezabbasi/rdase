@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Distinguish execution claims, candidate-bound evidence, and independent acceptance across the delivery loop, including the path from rejection to correction and re-review.
+
 ## v0.1.0
 
 - Publish the first English edition of Repository-Driven Agentic Software Engineering.

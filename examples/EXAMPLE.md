@@ -17,8 +17,8 @@ The first working journey is simple: staff schedule an appointment, a sandbox re
 
 ## Execute, review, progress
 
-- **Execute:** Implement the slice and record the exact Git candidate, command outcomes, and limitations. Keep the approved boundary between opt-out and provider handoff explicit.
-- **Review:** A non-author checks evidence for both orderings, the visible outcome, and minimal audit content. Record the decision against that exact candidate.
-- **Progress:** After acceptance, update the baseline and select the next outcome, such as retrying transient failures without sending duplicates. If rejected, repair the related defects before selecting new work.
+- **Execute:** Suppose the report for candidate A claims both orderings work, but the test output shows only opt-out winning. The report is a claim; the output supports one ordering, not both.
+- **Review:** The independent reviewer records REJECT for A: the provider-handoff-first ordering is unproven. EXECUTE addresses the finding in the same package and records fresh evidence for candidate B. The reviewer checks both orderings, the visible status, and the audit event against B before accepting it.
+- **Progress:** Only a recorded ACCEPT for B can move the baseline and open the next outcome. No new package, relaxed criterion, or routine human intervention is needed to resolve the rejection.
 
 Live patient data and sending require separate privacy and release decisions.

@@ -5,7 +5,7 @@ Existing functionality to reuse:
 Dependencies and authority decisions:
 Behavior and invariants (including negative paths):
 Implementation boundaries and migration impact:
-| Scenario | Given / When / Then | Executable verification |
+| Criterion / scenario | Given / When / Then | Executable check and expected evidence |
 |---|---|---|
 Fast and complete gate commands:
 Acceptance evidence required:
