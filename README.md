@@ -56,6 +56,8 @@ A rejection returns to execution with consolidated findings. A missing human dec
 
 This is RDASE's lightweight adaptation of the MAZGA concept, not a required schema or an official MAZGA registry. Combine the building blocks you need: a requirement, for example, can express an **Intent** under a **Constraint** in a specific **Context**. See the [Knowledge Atom guide](engineering/KNOWLEDGE.md).
 
+See [Four commands, many models](examples/FOUR-COMMANDS-MULTI-MODEL.md) for the copy-ready prompts and an anonymized example of a review and model handoff.
+
 Use the [operating guide](GUIDE.md) for role separation, verification, risk, and release. [AGENTS.md](AGENTS.md) is a starter agent contract to adapt to your own project. See the [changelog](CHANGELOG.md) for version history and [contributing guide](CONTRIBUTING.md) to propose improvements.
 
 RDASE was developed by Alireza Abbasi. **v0.1.0** is the initial public edition of the method; it does not prescribe a product stack.
