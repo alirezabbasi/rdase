@@ -1,5 +1,6 @@
 # Capability ID — title
 User outcome / starting SHA (accepted baseline, or unaccepted setup for the first package) / criteria revision:
+Start here (approved criteria, applicable canonical decision or contract revisions, and source/test entry points):
 Scope and non-goals:
 Existing functionality to reuse:
 Dependencies and authority decisions:

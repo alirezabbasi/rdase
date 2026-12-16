@@ -28,6 +28,13 @@ PLAN: inspect accepted baseline and existing work, select one coherent capabilit
 
 Independent REVIEW establishes whether the capability meets its approved criteria. PROGRESS asks whether the observed outcome for users moved toward the roadmap target. Compare the same outcome with its agreed baseline and target, and record the evidence and unknowns. An accepted capability can have an unmeasured impact; keep the acceptance and record the impact as unknown. Use the comparison to decide whether to build the next capability, improve the current outcome, or measure it first.
 
+### Keep the next package's reading list short
+
+The repository remembers more than the next agent needs to read. Start from the current delivery state and active package, not the archive. In PLAN, add a short **Start here** list: approved criteria, applicable canonical decisions or contracts, and source and test entry points. Open older material only when a specific criterion, dependency, finding, or question calls for it.
+
+After ACCEPT, PROGRESS carries lasting decisions and unresolved blockers forward. Mark retired working notes as superseded, link their replacements, and take them off the default reading path. Preserve the accepted candidate, independent review, reproducible evidence, and their references. Move retired material only once active links, tools, and verification gates are checked. This is part of PROGRESS, not a new stage.
+
+
 ## 6. Verification
 
 An execution record says what the implementer claims. Verification evidence shows what was observed for each material acceptance criterion on the pinned candidate. The independent reviewer checks that evidence against the approved criteria and records the decision. Missing, mismatched, or inconclusive evidence leaves a criterion unproven; do not infer acceptance from the report or a green summary.
