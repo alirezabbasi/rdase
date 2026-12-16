@@ -1,4 +1,11 @@
 # 05 — PROGRESS
+
+Verify and record the independent acceptance. Reconcile the repository baseline, task registry and product roadmap. Identify the next highest-value deliverable product capability. Preserve unresolved authority decisions and release blockers. Do not reopen accepted decisions without material evidence.
+
+Before selecting the next capability, compare the observed user outcome with the agreed baseline and target. Record what the evidence shows and what remains unknown. Use that comparison to decide whether to build, improve, or measure next.
+
+## Operating guidance
+
 Read AGENTS.md and the latest authoritative review for the exact active candidate. Verify reviewer authority, independence, candidate SHA, and criteria revision. Use the independent review record as the basis for progress; an execution report, passing check, or READY FOR REVIEW status does not authorize it.
 
 - **ACCEPT:** Continue with PROGRESS below.

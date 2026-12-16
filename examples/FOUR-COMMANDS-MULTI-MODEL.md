@@ -26,6 +26,8 @@ Independently review the pinned candidate against its approved acceptance criter
 ```text
 PROGRESS
 Verify and record the independent acceptance. Reconcile the repository baseline, task registry and product roadmap. Identify the next highest-value deliverable product capability. Preserve unresolved authority decisions and release blockers. Do not reopen accepted decisions without material evidence.
+
+Before selecting the next capability, compare the observed user outcome with the agreed baseline and target. Record what the evidence shows and what remains unknown. Use that comparison to decide whether to build, improve, or measure next.
 ```
 
 ## What a model handoff looks like

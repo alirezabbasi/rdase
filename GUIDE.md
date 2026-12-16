@@ -24,6 +24,10 @@ Use [Knowledge Atoms](engineering/KNOWLEDGE.md) for concepts, invariants, decisi
 
 PLAN: inspect accepted baseline and existing work, select one coherent capability, define scope/non-goals, behavior, security, migration impact and executable acceptance. Persist package and exact criteria before implementation. EXECUTE: implement end-to-end, run focused tests while iterating, then complete gate, commit coherent changes and pin SHA. REVIEW: independent non-author checks actual code and reproducible evidence, tests adversarial cases, records ACCEPT/REJECT. PROGRESS: record acceptance, integrate without unreviewed changes, update baseline/backlog, choose next capability; PLAN prepares next package. Rejection returns to EXECUTE, not to new architecture planning. Authority blocker records exact decision and resume stage. If scope changes, update package with approval and re-review affected criteria.
 
+### Decide what to do next using product outcomes
+
+Independent REVIEW establishes whether the capability meets its approved criteria. PROGRESS asks whether the observed outcome for users moved toward the roadmap target. Compare the same outcome with its agreed baseline and target, and record the evidence and unknowns. An accepted capability can have an unmeasured impact; keep the acceptance and record the impact as unknown. Use the comparison to decide whether to build the next capability, improve the current outcome, or measure it first.
+
 ## 6. Verification
 
 An execution record says what the implementer claims. Verification evidence shows what was observed for each material acceptance criterion on the pinned candidate. The independent reviewer checks that evidence against the approved criteria and records the decision. Missing, mismatched, or inconclusive evidence leaves a criterion unproven; do not infer acceptance from the report or a green summary.
