@@ -28,6 +28,10 @@ The first [PLAN](prompts/02-plan.md) turns that journey into one work package wi
 
 See the [quickstart](START.md#from-idea-to-first-plan-and-execution) for what to record at each handoff and the [worked example](examples/EXAMPLE.md) for what a first package looks like.
 
+## Desk: the active workbench
+
+[Open Desk](desk/START.md) to orient a new session without replaying the old chat. [The Desk guide](DESK.md) shows how to prepare, reuse and clear the active context, with copy-ready commands and a worked example.
+
 ## The loop
 
 | Step | Output |

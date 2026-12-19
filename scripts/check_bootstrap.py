@@ -12,6 +12,7 @@ REQUIRED = (
     "delivery/BACKLOG.md", "delivery/STATE.json", "examples/EXAMPLE.md",
     "templates/DECISION.md", "templates/EXECUTION.md",
     "templates/PACKAGE.md", "templates/REVIEW.md",
+    "DESK.md", "desk/START.md", "templates/DESK.md",
 )
 STAGES = {"IDEA", "BOOTSTRAP", "PLAN", "EXECUTE", "REVIEW", "PROGRESS", "BLOCKED"}
 LINK = re.compile(r"!?\[[^\]\n]+\]\(([^\s)]+)\)")

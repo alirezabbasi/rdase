@@ -6,6 +6,8 @@ Before selecting the next capability, compare the observed user outcome with the
 
 ## Operating guidance
 
+With Desk, keep the same active package and refresh the review pointer on REJECT. Only after recording a verified ACCEPT, remove obsolete active pointers and set `desk/START.md` to IDLE until PLAN prepares the next work package. Do not clear canonical notes, evidence or open blockers.
+
 Read AGENTS.md and the latest authoritative review for the exact active candidate. Verify reviewer authority, independence, candidate SHA, and criteria revision. Use the independent review record as the basis for progress; an execution report, passing check, or READY FOR REVIEW status does not authorize it.
 
 - **ACCEPT:** Continue with PROGRESS below.

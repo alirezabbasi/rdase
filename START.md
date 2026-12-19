@@ -18,6 +18,10 @@ The lifecycle numbers describe the journey, not seven new prompts or gates. Keep
 
 **Ready for the first EXECUTE?** One named user can complete one thin journey; scope and material decisions are approved; the work package says what must happen, what must not happen, and how to verify both. A screen, an API that runs by itself, or a green build is not the first product outcome.
 
+## Start a session with Desk
+
+[Desk](desk/START.md) holds links for one active package. PLAN fills it; add the Desk line from the [usage guide](DESK.md#copy-ready-execution) only before the first EXECUTE. After REJECT, link the latest findings in Desk and reuse the unchanged EXECUTE command; in a fresh session, supply Desk as context. After ACCEPT, PROGRESS records the durable outcome and leaves Desk idle for PLAN.
+
 ## The recurring loop
 
 | Situation | Next prompt |
